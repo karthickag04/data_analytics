@@ -132,3 +132,7 @@ https://chatgpt.com/share/691ebcf7-43e0-800b-bfae-bb3bce752362
 
 filter functions
 https://chatgpt.com/share/6937d221-c3f8-800b-95a7-6266c1349a89
+
+
+Time intelligence function with Report generation
+https://chatgpt.com/share/6b0d2f48-2d9c-83ec-9d35-3f4a27ef862e
